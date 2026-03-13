@@ -38,6 +38,14 @@ sudo python3 user/flow_monitor.py -i eth0 --top 10 --interval 2 --pps-threshold 
 
 Change `eth0` to your interface.
 
+## Limitations
+
+- IPv4 only (no IPv6 parsing)
+- No VLAN parsing
+- Tracks TCP/UDP only
+- Flow table is in-memory and resets when the program stops
+- Current output is terminal-only (no file export)
+
 ## Why this project
 
 This project is meant to show practical eBPF basics:
